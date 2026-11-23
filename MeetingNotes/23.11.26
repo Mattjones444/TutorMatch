@@ -1,0 +1,53 @@
+TutorMatch – MSc Dissertation Supervision Meeting Notes
+
+Date: 23 November 2026
+Project: TutorMatch – MSc Software Development
+Meeting Type: Dissertation Supervision
+
+1. Review of Use Case Diagrams and Functional Requirements
+
+Reviewed the existing use case diagrams and functional requirements for TutorMatch.
+
+Updated the Parent/Carer use case diagram to include an additional <<include>> relationship between Book Tutoring Session and View Tutor Profiles.
+
+Identified additional use cases, including the ability for parents/carers to leave reviews of tutors.
+
+Expanded the functional requirements to include additional functionality and associated validation rules.
+
+Agreed that the functional requirements were sufficiently developed to progress to the design phase of the project.
+
+2. Design Documentation
+
+Discussed the use of UML Activity Diagrams to illustrate key processes and user interactions within TutorMatch.
+
+Confirmed that Activity Diagrams should be included in the design chapter of the dissertation.
+
+Discussed the inclusion of a data dictionary to document the data structures and attributes used by the application.
+
+3. User Interface Design and Wireframes
+
+Reviewed an initial wireframe for the TutorMatch homepage.
+
+Discussed the importance of developing wireframes to illustrate the proposed user interface and navigation.
+
+Identified the next wireframes to be developed:
+
+Main tutor search/landing page.
+
+Tutor profile page.
+
+4. Conceptual Data Modelling
+
+Reviewed the initial identification of the main entities required to store data within the TutorMatch application.
+
+Discussed the Conceptual Data Model and the relationships between the identified entities.
+
+Considered how the database structure would evolve when progressing from the conceptual to the logical data model.
+
+Identified that some entities may need to be separated to accommodate one-to-many relationships, particularly:
+
+Tutors offering multiple subjects, educational levels and pricing combinations.
+
+Tutors defining multiple availability periods.
+
+Recognised that additional entities may therefore be required within the logical data model to represent these relationships appropriately.

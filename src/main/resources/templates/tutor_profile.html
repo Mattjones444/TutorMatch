@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TutorMatch | Tutor Profile</title>
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <link rel="stylesheet" th:href="@{/css/tutor.css}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a class="logo" href="/">Tutor<span>Match</span></a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/tutors">Find a Tutor</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/register">Register</a></li>
+                <li><a class="btn" href="/login">Login</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="tutor-page">
+        <div class="container">
+
+            <a href="/tutors" class="back-link">
+                &larr; Back to tutor search
+            </a>
+
+            <!-- Tutor profile header -->
+            <section class="profile-header panel">
+
+                <div class="profile-avatar" aria-hidden="true">
+                    JW
+                </div>
+
+                <div class="profile-heading">
+                    <h1>James Wilson</h1>
+                    <p>GCSE and A-Level Mathematics Tutor</p>
+
+                    <p class="experience">
+                        9 years of tutoring experience
+                    </p>
+
+                    <div class="profile-rating">
+                        <span class="stars" aria-label="5 stars">
+                            ★★★★★
+                        </span>
+                        <span>4.9 (24 sample reviews)</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Main profile layout -->
+            <div class="profile-layout">
+
+                <div class="profile-main">
+
+                    <!-- About the tutor -->
+                    <section class="panel">
+                        <h2>About Me</h2>
+
+                        <p>
+                            I am an experienced mathematics tutor
+                            who helps students build confidence
+                            and develop their understanding through
+                            personalised lessons.
+                        </p>
+
+                        <p>
+                            My approach focuses on identifying
+                            gaps in understanding and adapting
+                            lessons to suit the individual
+                            learning needs of each student.
+                        </p>
+                    </section>
+
+                    <!-- Qualifications -->
+                    <section class="panel">
+                        <h2>Qualifications</h2>
+
+                        <ul class="qualification-list">
+                            <li>BSc (Hons) Mathematics</li>
+                            <li>PGCE Secondary Mathematics</li>
+                            <li>Qualified Teacher Status (QTS)</li>
+                        </ul>
+                    </section>
+
+                    <!-- Tutoring offerings -->
+                    <section class="panel">
+                        <h2>Subjects and Pricing</h2>
+
+                        <div class="subject-row">
+                            <div>
+                                <h3>Mathematics</h3>
+                                <p>GCSE</p>
+                            </div>
+                            <span class="subject-price">£25/hr</span>
+                        </div>
+
+                        <div class="subject-row">
+                            <div>
+                                <h3>Mathematics</h3>
+                                <p>A-Level</p>
+                            </div>
+                            <span class="subject-price">£30/hr</span>
+                        </div>
+
+                    </section>
+
+                    <!-- Parent reviews -->
+                    <section class="panel">
+                        <h2>Parent Reviews</h2>
+
+                        <article class="profile-review">
+                            <div class="stars" aria-label="5 out of 5 stars">
+                                ★★★★★
+                            </div>
+
+                            <p>
+                                James helped my daughter develop
+                                her confidence in mathematics.
+                            </p>
+
+                            <span class="review-author">
+                                Sample parent review
+                            </span>
+                        </article>
+
+                        <article class="profile-review">
+                            <div class="stars" aria-label="5 out of 5 stars">
+                                ★★★★★
+                            </div>
+
+                            <p>
+                                Lessons were well structured
+                                and tailored to my son's needs.
+                            </p>
+
+                            <span class="review-author">
+                                Sample parent review
+                            </span>
+                        </article>
+
+                    </section>
+
+                </div>
+
+                <!-- Booking sidebar -->
+                <aside class="profile-sidebar">
+
+                    <section class="panel booking-panel">
+                        <h2>Book a Session</h2>
+
+                        <p>Prices from</p>
+
+                        <div class="booking-price">
+                            £25 <span>/ hour</span>
+                        </div>
+
+                        <div class="booking-details">
+                            <p><strong>Delivery:</strong> Online</p>
+                            <p><strong>Duration:</strong> 60 minutes</p>
+                        </div>
+
+                        <h3>Typical Availability</h3>
+
+                        <ul class="availability-list">
+                            <li>
+                                <strong>Monday</strong>
+                                <span>16:00 - 19:00</span>
+                            </li>
+                            <li>
+                                <strong>Tuesday</strong>
+                                <span>17:00 - 20:00</span>
+                            </li>
+                            <li>
+                                <strong>Thursday</strong>
+                                <span>16:00 - 19:00</span>
+                            </li>
+                        </ul>
+
+                        <button type="button" class="btn full-width">
+                            Request Booking
+                        </button>
+
+                        <button type="button" class="btn-outline full-width">
+                            Contact Tutor
+                        </button>
+
+                    </section>
+
+                </aside>
+
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

@@ -1,12 +1,137 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
 <head>
     <meta charset="UTF-8">
-    <title>TutorMatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TutorMatch | Find the Right Tutor</title>
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
 </head>
+
 <body>
-    <h1>Welcome to TutorMatch</h1>
-    <p>Find the right tutor for your learning needs.</p>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a class="logo" href="/">
+                Tutor<span>Match</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a class="active" href="/">Home</a></li>
+                <li><a href="/tutors">Find a Tutor</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="/register">Register</a></li>
+                <li><a class="btn" href="/login">Login</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+<!-- Hero section -->
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <h1>Find the Right Tutor for Your Child</h1>
+
+            <p>
+                Find personalised tutoring that matches your
+                child's learning needs.
+            </p>
+
+            <a href="/tutors" class="btn">Find a Tutor</a>
+
+        </div>
+
+    </div>
+</section>
+
+        <!-- About section -->
+        <section class="about section" id="about">
+            <div class="container">
+
+                <h2>What is TutorMatch?</h2>
+
+                <p class="section-intro">
+                    TutorMatch helps parents and carers find suitable
+                    tutors based on their child's individual learning
+                    requirements, budget and availability.
+                </p>
+
+                <div class="features">
+
+                    <article class="feature">
+                        <div class="feature-icon" aria-hidden="true">◎</div>
+                        <h3>Personalised Matching</h3>
+                        <p>
+                            Find tutors suited to your child's
+                            individual learning needs.
+                        </p>
+                    </article>
+
+                    <article class="feature">
+                        <div class="feature-icon" aria-hidden="true">£</div>
+                        <h3>Affordable Tutoring</h3>
+                        <p>
+                            Find tutoring options that work
+                            within your budget.
+                        </p>
+                    </article>
+
+                    <article class="feature">
+                        <div class="feature-icon" aria-hidden="true">✓</div>
+                        <h3>Flexible Booking</h3>
+                        <p>
+                            Find and book sessions that fit
+                            around your family's schedule.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Parent reviews section -->
+        <section class="reviews section">
+            <div class="container">
+
+                <h2>Parent Reviews</h2>
+
+                <div class="review-grid">
+
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>Example parent review.</p>
+                        <span class="review-author">Sample testimonial</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>Example parent review.</p>
+                        <span class="review-author">Sample testimonial</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>Example parent review.</p>
+                        <span class="review-author">Sample testimonial</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
 </body>
+
 </html>

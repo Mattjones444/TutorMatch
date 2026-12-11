@@ -1,0 +1,624 @@
+
+/* ==============================
+   Shared tutor page styles
+   ============================== */
+
+.tutor-page {
+    background-color: var(--light-grey);
+    min-height: calc(100vh - 80px);
+    padding: 35px 0 60px;
+}
+
+.panel {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.panel h2 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.panel h3 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.panel p + p {
+    margin-top: 15px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--secondary);
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+button {
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+button.btn {
+    border: 1px solid var(--secondary);
+}
+
+button:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.btn-outline {
+    display: inline-block;
+    background-color: var(--white);
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    border-radius: 6px;
+    padding: 12px 26px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.btn-outline:hover {
+    background-color: var(--light-teal);
+}
+
+.btn-danger {
+    background-color: var(--white);
+    color: #B91C1C;
+    border: 1px solid #B91C1C;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background-color: #FEF2F2;
+}
+
+.full-width {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+}
+
+
+/* ==============================
+   Tutor profile header
+   ============================== */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.profile-avatar {
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: var(--light-teal);
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.profile-heading h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.profile-heading p {
+    font-size: 1.05rem;
+}
+
+.experience {
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+.profile-rating {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.profile-rating .stars {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   Tutor profile layout
+   ============================== */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.profile-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.qualification-list {
+    padding-left: 20px;
+}
+
+.qualification-list li {
+    margin-bottom: 10px;
+}
+
+.subject-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.subject-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.subject-price {
+    color: var(--secondary);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.profile-review {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-review:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.profile-review p {
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   Booking sidebar
+   ============================== */
+
+.booking-panel {
+    position: sticky;
+    top: 25px;
+}
+
+.booking-price {
+    color: var(--secondary);
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.booking-price span {
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.booking-details {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    margin-bottom: 24px;
+}
+
+.booking-details p + p {
+    margin-top: 8px;
+}
+
+.availability-list {
+    list-style: none;
+    margin: 15px 0 25px;
+}
+
+.availability-list li {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    background-color: var(--light-teal);
+    color: var(--secondary);
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.booking-panel .btn-outline {
+    margin-top: 12px;
+}
+
+
+/* ==============================
+   Dashboard header
+   ============================== */
+
+.dashboard-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.small-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: var(--light-teal);
+    color: var(--secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ==============================
+   Dashboard layout
+   ============================== */
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    min-height: calc(100vh - 80px);
+}
+
+.dashboard-sidebar {
+    background-color: var(--primary);
+    padding: 35px 20px;
+    color: var(--white);
+}
+
+.sidebar-heading {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #CBD5E1;
+    margin: 0 12px 20px;
+}
+
+.sidebar-links {
+    list-style: none;
+}
+
+.sidebar-links li {
+    margin-bottom: 8px;
+}
+
+.sidebar-links a,
+.sidebar-links button {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 6px;
+    color: var(--white);
+    background-color: transparent;
+    text-align: left;
+    transition: background-color 0.2s;
+}
+
+.sidebar-links a:hover,
+.sidebar-links button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-links .active {
+    background-color: var(--secondary);
+    font-weight: 600;
+}
+
+.sidebar-links a:focus-visible,
+.sidebar-links button:focus-visible {
+    outline-color: var(--white);
+}
+
+.dashboard-main {
+    background-color: var(--light-grey);
+    padding: 35px;
+    min-width: 0;
+}
+
+.dashboard-heading {
+    margin-bottom: 30px;
+}
+
+.dashboard-heading h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   Dashboard overview cards
+   ============================== */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card h2 {
+    font-size: 1rem;
+    color: var(--text);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.stat-number {
+    display: block;
+    color: var(--primary);
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   Booking management
+   ============================== */
+
+.dashboard-section {
+    margin-bottom: 25px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.booking-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.booking-table th {
+    background-color: var(--light-grey);
+    color: var(--primary);
+    font-weight: 600;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.booking-table td {
+    padding: 18px 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.booking-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.booking-table tbody tr:hover {
+    background-color: var(--light-grey);
+}
+
+.table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status.pending {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.status.confirmed {
+    background-color: var(--light-teal);
+    color: var(--secondary);
+}
+
+.status.cancelled {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+.status.completed {
+    background-color: #E2E8F0;
+    color: var(--primary);
+}
+
+
+/* ==============================
+   Availability management
+   ============================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.availability-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.day-card {
+    background-color: var(--light-teal);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 8px;
+    text-align: center;
+}
+
+.day-card h3 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.day-card p {
+    color: var(--secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.day-card.unavailable {
+    background-color: var(--light-grey);
+}
+
+.day-card.unavailable p {
+    color: #64748B;
+}
+
+
+/* ==============================
+   Responsive design
+   ============================== */
+
+@media (max-width: 1200px) {
+
+    .availability-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 1000px) {
+
+    .dashboard-layout {
+        grid-template-columns: 190px minmax(0, 1fr);
+    }
+
+    .dashboard-main {
+        padding: 25px;
+    }
+
+    .dashboard-stats {
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .profile-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .booking-panel {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-rating {
+        justify-content: center;
+    }
+
+    .profile-heading h1 {
+        font-size: 1.8rem;
+    }
+
+    .profile-avatar {
+        width: 110px;
+        height: 110px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-sidebar {
+        padding: 15px;
+    }
+
+    .sidebar-heading {
+        display: none;
+    }
+
+    .sidebar-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar-links li {
+        margin-bottom: 0;
+    }
+
+    .sidebar-links a,
+    .sidebar-links button {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+    .dashboard-main {
+        padding: 20px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .availability-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-heading {
+        flex-wrap: wrap;
+    }
+}

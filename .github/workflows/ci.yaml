@@ -14,12 +14,42 @@ permissions:
   contents: read
 
 jobs:
-  build-and-test:
 
+  # Stage 1 - Build
+  build:
+
+    name: Build
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Make Maven wrapper executable
+        run: chmod +x mvnw
+
+      - name: Compile application
+        run: ./mvnw -B clean compile
+
+
+  # Stage 2 - Test
+  test:
+
+    name: Test
+    needs: build
     runs-on: ubuntu-latest
 
     services:
       postgres:
+
         image: postgres:17
 
         env:
@@ -43,11 +73,9 @@ jobs:
 
     steps:
 
-      # Retrieve source code
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      # Configure Java and Maven
       - name: Set up Java 21
         uses: actions/setup-java@v4
         with:
@@ -55,10 +83,8 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
-      # Enable Maven wrapper execution
       - name: Make Maven wrapper executable
         run: chmod +x mvnw
 
-      # Build, test and verify the application
-      - name: Build and run automated tests
-        run: ./mvnw -B clean verify
+      - name: Run automated tests
+        run: ./mvnw -B test

@@ -64,7 +64,9 @@
                     </li>
 
                     <li>
-                        <button type="button">Logout</button>
+                        <form th:action="@{/logout}" method="post">
+                        <button type="submit">Logout</button>
+                        </form>
                     </li>
 
                 </ul>

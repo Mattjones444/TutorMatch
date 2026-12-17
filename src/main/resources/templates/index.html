@@ -8,6 +8,8 @@
     <title>TutorMatch | Find the Right Tutor</title>
 
     <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <link rel="stylesheet" th:href="@{/css/login.css}">
+    <script th:src="@{/js/login.js}" defer></script>
 </head>
 
 <body>
@@ -131,6 +133,85 @@
         </section>
 
     </main>
+
+<!-- Login modal -->
+    <dialog id="login-modal"
+        class="login-modal"
+        th:if="${showLogin == true}"
+        aria-labelledby="login-title"
+        open>
+
+    <div class="login-heading">
+
+        <h2 id="login-title">Login</h2>
+
+        <a th:href="@{/}"
+           class="login-close"
+           aria-label="Close login">
+            &times;
+        </a>
+
+    </div>
+
+        <p class="login-intro">
+        Welcome back to TutorMatch.
+        </p>
+
+    <!-- Authentication error -->
+    <div class="login-error"
+         th:if="${param.error != null}"
+         role="alert">
+
+        Incorrect email address or password.
+    </div>
+
+    <!-- Login form -->
+    <form th:action="@{/login}"
+          method="post"
+          class="login-form">
+
+        <div class="form-group">
+
+            <label for="email">Email address</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email address"
+                   autocomplete="username"
+                   required
+                   autofocus>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="password">Password</label>
+
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="Enter your password"
+                   autocomplete="current-password"
+                   required>
+
+        </div>
+
+        <button type="submit" class="btn login-submit">
+            Login
+        </button>
+
+    </form>
+
+    <p class="login-register">
+
+        Don't have an account?
+        <a th:href="@{/register}">Register</a>
+
+    </p>
+
+</dialog>
+
 
 </body>
 
